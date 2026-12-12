@@ -1,0 +1,254 @@
+{
+  "name": "us-work-from-home",
+  "title": "Working from home in the US since 1965",
+  "description": "Americans worked about a quarter of their paid days from home in 2026 (26% on average from January to November), almost four times the 7% of 2019 but far below the 62% of May 2020; the yearly average has slipped by about a point a year on average since 2022. Monthly share of paid full workdays worked from home since May 2020, with fully remote, hybrid and fully on-site shares, women and men, and employers' plans against workers' wishes, plus occasional estimates from 1965 and annual ones from 2003, from the Survey of Working Arrangements and Attitudes (WFH Research).",
+  "keywords": [
+    "working from home",
+    "remote work",
+    "hybrid work",
+    "telework",
+    "WFH",
+    "SWAA",
+    "United States",
+    "labour",
+    "time series",
+    "monthly"
+  ],
+  "temporalCoverage": "1965/2026-11",
+  "spatialCoverage": "United States",
+  "citation": "Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis, 2026. \"Why working from home will stick,\" National Bureau of Economic Research Working Paper 28731. Data: WFH Research, https://wfhresearch.com/data/. Packaged as \"Working from home in the US since 1965\", DataHub, https://datahub.io/core/us-work-from-home.",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0. \"Copyright 2026 by Jose Maria Barrero, Nicholas Bloom, and Steven J. Davis. The data in this .xlsx file are made available under the CC-BY 4.0 license.\" Cite: Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis, 2026. \"Why working from home will stick,\" National Bureau of Economic Research Working Paper 28731. Data: WFH Research, https://wfhresearch.com/data/",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "WFH Research, time series data (WFHtimeseries_monthly.xlsx, December 2026 update), from the Survey of Working Arrangements and Attitudes (SWAA) by Barrero, Bloom and Davis",
+      "path": "https://wfhresearch.com/data/"
+    },
+    {
+      "title": "Workbook snapshot used",
+      "path": "https://wfhresearch.com/wp-content/uploads/2026/12/WFHtimeseries_monthly.xlsx"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-13"
+  },
+  "resources": [
+    {
+      "path": "data/wfh-monthly.csv",
+      "name": "wfh-monthly",
+      "title": "Working from home, monthly since May 2020 (SWAA)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Month of the survey wave, written as its first day (YYYY-MM-01). May 2020 to November 2026."
+          },
+          {
+            "name": "wfh_share",
+            "type": "number",
+            "description": "Share of full paid working days worked from home, percent; equal-weighted average across workers (SWAA wfhcovid_matquestion)."
+          },
+          {
+            "name": "wfh_share_workday_weighted",
+            "type": "number",
+            "description": "The same share with each worker weighted by days worked in the reference week, percent (equal-weighted before November 2020)."
+          },
+          {
+            "name": "full_onsite",
+            "type": "number",
+            "description": "Full-time wage and salary workers fully on site, percent. From November 2021."
+          },
+          {
+            "name": "hybrid",
+            "type": "number",
+            "description": "Full-time wage and salary workers in hybrid arrangements (some days at home, some on site), percent. From November 2021."
+          },
+          {
+            "name": "full_remote",
+            "type": "number",
+            "description": "Full-time wage and salary workers fully remote, percent. From November 2021."
+          },
+          {
+            "name": "wfh_share_women",
+            "type": "number",
+            "description": "Share of full paid working days worked from home, women, percent."
+          },
+          {
+            "name": "wfh_share_men",
+            "type": "number",
+            "description": "Share of full paid working days worked from home, men, percent."
+          },
+          {
+            "name": "actual_days_per_week",
+            "type": "number",
+            "description": "Actual work-from-home days per week, all workers, 3-month moving average. Empty for September 2023 (suppressed by the authors)."
+          },
+          {
+            "name": "employer_planned_days_per_week",
+            "type": "number",
+            "description": "Work-from-home days per week employers plan after the pandemic (later: one year ahead), all workers, 3-month moving average. Empty for September 2023 (suppressed by the authors)."
+          },
+          {
+            "name": "worker_desired_days_per_week",
+            "type": "number",
+            "description": "Work-from-home days per week workers say they want, all workers, 3-month moving average. Empty for September 2023 (suppressed by the authors)."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "WFH Research's note for the month (question change in November 2020; June 2020 and September 2023 values imputed). Empty otherwise."
+          }
+        ],
+        "primaryKey": [
+          "date"
+        ]
+      }
+    },
+    {
+      "path": "data/wfh-history.csv",
+      "name": "wfh-history",
+      "title": "Working from home, annual 1965-2019 then monthly",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "First day of the year for annual time-use estimates (1965-2019); first day of the month for SWAA survey waves (May 2020 onward)."
+          },
+          {
+            "name": "wfh_share",
+            "type": "number",
+            "description": "Share of full paid working days worked from home, percent."
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "AHTUS (American Heritage Time Use Study, 1965-1998), ATUS (American Time Use Survey, 2003-2019) or SWAA (Survey of Working Arrangements and Attitudes, May 2020 on)."
+          },
+          {
+            "name": "full_remote_share",
+            "type": "number",
+            "description": "Share of US workers fully remote, percent, from the American Community Survey (2003-2019). Empty otherwise."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "WFH Research's note for the row. Empty otherwise."
+          }
+        ],
+        "primaryKey": [
+          "date"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "wfh-share",
+      "title": "Working from home settled at about a quarter of US workdays, about four times its 2019 level",
+      "description": "Share of full paid working days worked from home in the US, monthly since May 2020. Source: Barrero, Bloom and Davis, WFH Research (CC BY 4.0).",
+      "resources": [
+        "wfh-monthly"
+      ],
+      "specType": "plot",
+      "spec": {
+        "dateFields": [
+          "date"
+        ],
+        "height": 360,
+        "marginLeft": 48,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            70
+          ],
+          "label": "Workdays worked from home (%)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "date",
+            "y": "wfh_share",
+            "stroke": "#111827"
+          },
+          {
+            "type": "ruleY",
+            "staticData": [
+              {
+                "v": 7.15
+              }
+            ],
+            "y": "v",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2023-01-01",
+                "v": 7.15,
+                "label": "2019, before the pandemic: 7%"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dy": -8
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2020-05-01",
+                "v": 61.71,
+                "label": "May 2020: 62%"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dx": 6
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2026-11-01",
+                "v": 27.81,
+                "label": "Nov 2026: 28%"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dy": -12
+          }
+        ]
+      }
+    }
+  ]
+}
