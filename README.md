@@ -1,4 +1,4 @@
-Americans worked about a quarter of their paid days from home in 2026: 26% on average from January to November, almost four times the 7% of 2019. The share peaked at 62% in May 2020, fell to about a third by 2021, and has slipped by about a point a year on average since: 30% in 2022, 29% in 2023, 28% in 2024, 27% in 2025 and 26% in January to November 2026.
+Americans worked about a quarter of their paid days from home in 2026: 26% on average from January to November, almost four times the 7% of 2019. The share peaked at 62% in May 2020, fell to about a third in 2021, and since 2022 the yearly average has slipped by about a point a year: 30% in 2022, 29% in 2023, 28% in 2024, 27% in 2025 and 26% in January to November 2026. Within 2026 it turned up, from 24.5% in January, the lowest month in the survey, to 28% in November.
 
 This dataset gives the share of paid full workdays worked from home in the US each month since May 2020, from the Survey of Working Arrangements and Attitudes (SWAA) run by Jose Maria Barrero, Nicholas Bloom and Steven J. Davis, with the shares of full-time employees who are fully on site, hybrid or fully remote, the shares for women and men, and how many home-working days employers plan against how many workers want. A second file gives the long history: occasional time-use estimates from 1965 (1965, 1975, 1993, 1995, 1998) and annual ones from 2003 to 2019.
 
@@ -6,7 +6,7 @@ This dataset gives the share of paid full workdays worked from home in the US ea
 
 Before the pandemic, working from home was rare and growing slowly: 0.4% of workdays in 1965, 3% in 2003 and 7% in 2019. In May 2020 it was 62%.
 
-Since then it has settled, not snapped back. The yearly average fell from 34% in 2021 to 30% in 2022, then to 29%, 28%, 27% and 26% (January to November 2026). Fully remote work is shrinking: 15% of full-time employees in November 2021, 11% in November 2026, while the fully on-site share rose from 54% to 60% and hybrid slipped from 30% to 29%.
+Since then it has settled, not snapped back. The yearly average fell from 34% in 2021 to 30% in 2022, then to 29%, 28%, 27% and 26% (January to November 2026). Fully remote work is shrinking: 14% of full-time employees on average in 2022, 12% in January to November 2026, while the fully on-site share rose from 57% to 62% and hybrid slipped from 29% to 26%.
 
 Workers still want more than they get. In the three months to November 2026 they wanted 2.4 days a week at home on average; employers planned 1.5 and workers actually had 1.4.
 
